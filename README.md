@@ -35,16 +35,18 @@ Star/snowflake schema:
 <!-- Add dashboard screenshots below -->
 
 ### Exec
-`(screenshot here)`
+<img width="1502" height="842" alt="Executive" src="https://github.com/user-attachments/assets/b4c44f84-235e-4770-91db-d9b676e3402e" />
 
 ### Operations
-`(screenshot here)`
+<img width="1407" height="841" alt="Operations" src="https://github.com/user-attachments/assets/449756e6-a412-4961-b66f-1bc3cf67bbeb" />
 
 ### Key Influencers
-`(screenshot here)`
+<img width="1452" height="852" alt="Key Influencers" src="https://github.com/user-attachments/assets/071d515b-d95c-4b0b-b5f3-66284b8e84f2" />
+
 
 ### Business Explorer
-`(screenshot here)`
+<img width="1436" height="846" alt="Business Explorer" src="https://github.com/user-attachments/assets/9b9bfae1-6fe2-4af6-8514-e25f54d8a065" />
+
 
 ## Key Business Insights
 
